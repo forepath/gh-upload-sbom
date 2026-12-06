@@ -58,6 +58,10 @@ Parent project uuid in Dependency-Track (available in DT v4.8 and later)
 
 **parentName is also required** Parent project version in Dependency-Track (available in DT v4.8 and later)
 
+### `isLatest`
+
+Mark the project version created by `autoCreate` as the latest version of the project, default `false`. Dependency-Track removes the flag from the previous latest version (available in DT v4.12 and later)
+
 ## Example usage
 
 With project name and version:

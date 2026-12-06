@@ -16,6 +16,7 @@ async function run() {
     const parent = core.getInput("parent");
     const parentName = core.getInput("parentname");
     const parentVersion = core.getInput("parentversion");
+    const isLatest = core.getInput("islatest") === "true";
 
     if (protocol !== "http" && protocol !== "https") {
       throw (
@@ -57,6 +58,9 @@ async function run() {
         autoCreate: autoCreate,
         bom: encodedBomContents,
       };
+      if (isLatest) {
+        bomPayload.isLatest = true;
+      }
       if (projectTags) {
         bomPayload.projectTags = projectTags
           .split(",")
