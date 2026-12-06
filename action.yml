@@ -46,6 +46,10 @@ inputs:
   parentversion:
     description: "Parent project version in Dependency-Track (available in DT v4.8 and later)"
     required: false
+  islatest:
+    description: "Mark the auto-created project version as the latest version of the project (available in DT v4.12 and later)"
+    default: "false"
+    required: false
 runs:
   using: "node24"
   main: "dist/index.js"
